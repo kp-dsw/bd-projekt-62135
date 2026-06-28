@@ -1,2 +1,2 @@
-# bd-projekt-62135
-Repozytorium projektu
+# Projekt Bazy Danych
+W tym repozytorium beda przechowywane wszystkie pliki z laboratorium.
